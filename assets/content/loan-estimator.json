@@ -4,7 +4,7 @@
     "description": "Estimate annual tuition, projected federal loan eligibility, and remaining costs for ASU Online programs using a content-driven planning tool."
   },
   "header": {
-    "brandLogoSrc": "/images/asu-horizontal-logo.png",
+    "brandLogoSrc": "images/asu-horizontal-logo.png",
     "brandLogoAlt": "Arizona State University",
     "brandLink": "#page-top",
     "heroId": "hero-section",
@@ -25,7 +25,7 @@
     "ctaText": "Estimate my costs",
     "ctaTarget": "#estimator-form",
     "supportingPoints": [],
-    "backgroundImage": "/images/asu-hero.png",
+    "backgroundImage": "images/asu-hero.png",
     "backgroundAlt": "ASU graduates celebrating at commencement."
   },
   "estimator": {
@@ -33,7 +33,7 @@
       "title": "Estimate your annual tuition and federal loan eligibility",
       "intro": "Use this planning tool to estimate tuition and federal Direct Loan eligibility for your ASU Online academic year.",
       "body": "Choose your student type, degree and expected enrollment to see a clearer year-at-a-glance estimate before you connect with enrollment services.",
-      "image": "/images/asu-overview.jpg"
+      "image": "images/asu-overview.jpg"
     },
     "form": {
       "title": "Student details",
