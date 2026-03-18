@@ -1,0 +1,15 @@
+<svg width="900" height="900" viewBox="0 0 900 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="900" fill="#F4F4F4"/>
+  <circle cx="690" cy="176" r="210" fill="#FFC627" fill-opacity="0.32"/>
+  <circle cx="192" cy="694" r="250" fill="#8C1D40" fill-opacity="0.16"/>
+  <rect x="132" y="162" width="636" height="520" rx="34" fill="white" stroke="#D6D6D6"/>
+  <rect x="186" y="220" width="178" height="24" rx="12" fill="#8C1D40"/>
+  <rect x="186" y="272" width="526" height="72" rx="18" fill="#F4F4F4"/>
+  <rect x="186" y="370" width="252" height="72" rx="18" fill="#F4F4F4"/>
+  <rect x="460" y="370" width="252" height="72" rx="18" fill="#F4F4F4"/>
+  <rect x="186" y="468" width="252" height="72" rx="18" fill="#F4F4F4"/>
+  <rect x="460" y="468" width="252" height="72" rx="18" fill="#F4F4F4"/>
+  <rect x="186" y="582" width="526" height="22" rx="11" fill="#FFC627"/>
+  <rect x="186" y="628" width="526" height="16" rx="8" fill="#D6D6D6"/>
+  <circle cx="566" cy="593" r="24" fill="white" stroke="#8C1D40" stroke-width="8"/>
+</svg>

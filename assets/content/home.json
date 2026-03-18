@@ -1,0 +1,18 @@
+{
+  "hero": {
+    "title": "RDS Loan Estimator Test",
+    "bgImageSource": ""
+  },
+  "intro": {
+    "icon": "info-circle",
+    "title": "Welcome",
+    "body": "This landing page is built with Nuxt 3 and the RDS Vue UI component library. Every section uses a pre-built design system component."
+  },
+  "cta": {
+    "title": "Get Started",
+    "body": "Ready to learn more? Click below to explore what we have to offer.",
+    "buttonText": "Learn More",
+    "link": "#",
+    "image": ""
+  }
+}

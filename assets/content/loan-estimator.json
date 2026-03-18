@@ -1,0 +1,570 @@
+{
+  "meta": {
+    "title": "Estimate your costs | ASU Online 2026-27",
+    "description": "Estimate annual tuition, projected federal loan eligibility, and remaining costs for ASU Online programs using a content-driven planning tool."
+  },
+  "header": {
+    "brandLogoSrc": "/images/asu-horizontal-logo.png",
+    "brandLogoAlt": "Arizona State University",
+    "brandLink": "#page-top",
+    "heroId": "hero-section",
+    "displayCta": true,
+    "ctaButtonText": "Jump to estimator",
+    "ctaButtonTarget": "estimator-form",
+    "navItems": {
+      "hero-section": "Overview",
+      "estimator-section": "Estimator",
+      "footer-support": "Support"
+    }
+  },
+  "hero": {
+    "eyebrow": "",
+    "title": "Estimate your ASU Online costs",
+    "body": "Get a fast annual view of tuition, federal student loans and what you may still need to cover.",
+    "notice": "",
+    "ctaText": "Estimate my costs",
+    "ctaTarget": "#estimator-form",
+    "supportingPoints": [],
+    "backgroundImage": "/images/asu-hero.png",
+    "backgroundAlt": "ASU graduates celebrating at commencement."
+  },
+  "estimator": {
+    "overview": {
+      "title": "Estimate your annual tuition and federal loan eligibility",
+      "intro": "Use this planning tool to estimate tuition and federal Direct Loan eligibility for your ASU Online academic year.",
+      "body": "Choose your student type, degree and expected enrollment to see a clearer year-at-a-glance estimate before you connect with enrollment services.",
+      "image": "/images/asu-overview.jpg"
+    },
+    "form": {
+      "title": "Student details",
+      "description": "Start with your student type, intended program, residency, and annual enrollment plan.",
+      "studentTypeLabel": "Select your student type",
+      "studentTypePlaceholder": "Choose a student type",
+      "degreeLabel": "What degree are you pursuing?",
+      "degreePlaceholder": "Choose an online degree",
+      "residencyLabel": "Choose your residency",
+      "residencyPlaceholder": "Choose a residency",
+      "dependencyLabel": "Are you a dependent?",
+      "dependencyHint": "For federal aid purposes, students under 24 who are claimed by their parents are typically treated as dependent students.",
+      "dependencyPlaceholder": "Choose dependency status",
+      "completedCreditsLabel": "Completed credits",
+      "completedCreditsHint": "Enter the credits earned before the 2026-27 academic year so the estimator can apply the correct undergraduate annual loan band.",
+      "completedCreditsPlaceholder": "Choose a completed credit range",
+      "semesterSectionTitle": "Credits per semester",
+      "semesterSectionDescription": "Choose the semesters you expect to attend, then set one credit load that applies to each selected term.",
+      "creditsSliderLabel": "How many credits will you take each semester?",
+      "creditsSliderHelper": "Move the slider to compare full-time and part-time enrollment scenarios for the academic year.",
+      "submitText": "Estimate my costs",
+      "resetText": "Start over",
+      "lockedMessage": "Complete the student details first to unlock semester planning.",
+      "semestersRequiredMessage": "Select at least one semester.",
+      "creditsRequiredMessage": "Set a credit load greater than zero to calculate an estimate."
+    },
+    "results": {
+      "title": "Your annual student loan estimate and tuition costs",
+      "descriptionPrefix": "This estimate is based on the academic year 2026-27 and your enrollment for",
+      "disclaimer": "The tuition estimate includes tuition and standard fees only. It does not include books, supplies, housing, transportation, or other personal expenses. Actual tuition bills and financial aid packages may vary.",
+      "pellTitle": "About your total",
+      "pellBody": "This estimate does not include the Pell Grant, which can provide up to $7,395 per year for eligible undergraduate students. Pell Grant funding does not need to be repaid and depends on financial need and enrollment intensity.",
+      "surplusTitle": "Coverage note",
+      "surplusBody": "Your estimated federal loan eligibility is higher than the projected tuition and fees. Treat that difference as planning context only, not a guaranteed refund.",
+      "tableHeaders": {
+        "semester": "Semester",
+        "credits": "Credits",
+        "tuition": "Tuition and fees",
+        "loan": "Federal loan",
+        "remaining": "Remaining costs due"
+      }
+    },
+    "support": {
+      "title": "Need to talk through your estimate?",
+      "body": "Connect with an enrollment coach to review program options, timelines, and financing questions before you apply.",
+      "ctaText": "Contact enrollment services",
+      "ctaHref": "https://asuonline.asu.edu/admission/get-started/"
+    },
+    "studentTypes": [
+      {
+        "value": "ug",
+        "label": "Undergraduate"
+      },
+      {
+        "value": "grad",
+        "label": "Graduate"
+      }
+    ],
+    "residencies": [
+      {
+        "value": "az",
+        "label": "Arizona resident"
+      },
+      {
+        "value": "nonaz",
+        "label": "Out-of-state resident"
+      }
+    ],
+    "dependencyOptions": [
+      {
+        "value": "dependent",
+        "label": "Yes"
+      },
+      {
+        "value": "independent",
+        "label": "No"
+      }
+    ],
+    "completedCreditBands": [
+      {
+        "value": "1",
+        "label": "0-23 credits (first year)"
+      },
+      {
+        "value": "2",
+        "label": "24-53 credits (second year)"
+      },
+      {
+        "value": "3",
+        "label": "54+ credits (third or fourth year)"
+      }
+    ],
+    "semesters": [
+      {
+        "id": "fall",
+        "label": "Fall 2026"
+      },
+      {
+        "id": "spring",
+        "label": "Spring 2027"
+      },
+      {
+        "id": "summer",
+        "label": "Summer 2027"
+      }
+    ],
+    "degrees": {
+      "ug": [
+        {
+          "value": "comm_ba",
+          "label": "Communication BA"
+        },
+        {
+          "value": "business_ba",
+          "label": "Business BA"
+        },
+        {
+          "value": "cs_bs",
+          "label": "Computer Science BS"
+        },
+        {
+          "value": "nursing_bsn",
+          "label": "Nursing BSN"
+        }
+      ],
+      "grad": [
+        {
+          "value": "eled_med",
+          "label": "Elementary Education MEd"
+        },
+        {
+          "value": "mba",
+          "label": "MBA"
+        },
+        {
+          "value": "sw_msw",
+          "label": "Social Work MSW"
+        },
+        {
+          "value": "eng_ms",
+          "label": "Engineering MS"
+        }
+      ]
+    },
+    "policies": {
+      "minimumCreditsToBorrow": 6,
+      "maximumCreditsPerSemester": 18,
+      "fullTimeCredits": {
+        "ug": 12,
+        "grad": 9
+      },
+      "ugAnnualLimits": {
+        "dependent": {
+          "1": 5500,
+          "2": 6500,
+          "3": 7500
+        },
+        "independent": {
+          "1": 9500,
+          "2": 10500,
+          "3": 12500
+        }
+      },
+      "gradAnnualLimit": 20500
+    },
+    "tuition": {
+      "comm_ba": {
+        "az": {
+          "1": 671,
+          "2": 1295,
+          "3": 1919,
+          "4": 2543,
+          "5": 3167,
+          "6": 3791,
+          "7": 4444,
+          "8": 5068,
+          "9": 5692,
+          "10": 6316,
+          "11": 6471,
+          "12": 6515,
+          "13": 6559,
+          "14": 6603,
+          "15": 6647,
+          "16": 6691,
+          "17": 6735,
+          "18": 6779
+        },
+        "nonaz": {
+          "1": 832,
+          "2": 1664,
+          "3": 2496,
+          "4": 3328,
+          "5": 4160,
+          "6": 4992,
+          "7": 4992,
+          "8": 4992,
+          "9": 4992,
+          "10": 4992,
+          "11": 4992,
+          "12": 4992,
+          "13": 4992,
+          "14": 4992,
+          "15": 4992,
+          "16": 4992,
+          "17": 4992,
+          "18": 4992
+        }
+      },
+      "business_ba": {
+        "az": {
+          "1": 680,
+          "2": 1360,
+          "3": 2040,
+          "4": 2720,
+          "5": 3400,
+          "6": 4080,
+          "7": 4080,
+          "8": 4080,
+          "9": 4080,
+          "10": 4080,
+          "11": 4080,
+          "12": 4080,
+          "13": 4080,
+          "14": 4080,
+          "15": 4080,
+          "16": 4080,
+          "17": 4080,
+          "18": 4080
+        },
+        "nonaz": {
+          "1": 1600,
+          "2": 3200,
+          "3": 4800,
+          "4": 6400,
+          "5": 8000,
+          "6": 9600,
+          "7": 9600,
+          "8": 9600,
+          "9": 9600,
+          "10": 9600,
+          "11": 9600,
+          "12": 9600,
+          "13": 9600,
+          "14": 9600,
+          "15": 9600,
+          "16": 9600,
+          "17": 9600,
+          "18": 9600
+        }
+      },
+      "cs_bs": {
+        "az": {
+          "1": 700,
+          "2": 1400,
+          "3": 2100,
+          "4": 2800,
+          "5": 3500,
+          "6": 4200,
+          "7": 4200,
+          "8": 4200,
+          "9": 4200,
+          "10": 4200,
+          "11": 4200,
+          "12": 4200,
+          "13": 4200,
+          "14": 4200,
+          "15": 4200,
+          "16": 4200,
+          "17": 4200,
+          "18": 4200
+        },
+        "nonaz": {
+          "1": 1640,
+          "2": 3280,
+          "3": 4920,
+          "4": 6560,
+          "5": 8200,
+          "6": 9840,
+          "7": 9840,
+          "8": 9840,
+          "9": 9840,
+          "10": 9840,
+          "11": 9840,
+          "12": 9840,
+          "13": 9840,
+          "14": 9840,
+          "15": 9840,
+          "16": 9840,
+          "17": 9840,
+          "18": 9840
+        }
+      },
+      "nursing_bsn": {
+        "az": {
+          "1": 760,
+          "2": 1520,
+          "3": 2280,
+          "4": 3040,
+          "5": 3800,
+          "6": 4560,
+          "7": 4560,
+          "8": 4560,
+          "9": 4560,
+          "10": 4560,
+          "11": 4560,
+          "12": 4560,
+          "13": 4560,
+          "14": 4560,
+          "15": 4560,
+          "16": 4560,
+          "17": 4560,
+          "18": 4560
+        },
+        "nonaz": {
+          "1": 1720,
+          "2": 3440,
+          "3": 5160,
+          "4": 6880,
+          "5": 8600,
+          "6": 10320,
+          "7": 10320,
+          "8": 10320,
+          "9": 10320,
+          "10": 10320,
+          "11": 10320,
+          "12": 10320,
+          "13": 10320,
+          "14": 10320,
+          "15": 10320,
+          "16": 10320,
+          "17": 10320,
+          "18": 10320
+        }
+      },
+      "eled_med": {
+        "az": {
+          "1": 550,
+          "2": 1100,
+          "3": 1650,
+          "4": 2200,
+          "5": 2750,
+          "6": 3300,
+          "7": 3850,
+          "8": 4400,
+          "9": 4950,
+          "10": 5500,
+          "11": 6050,
+          "12": 6050,
+          "13": 6050,
+          "14": 6050,
+          "15": 6050,
+          "16": 6050,
+          "17": 6050,
+          "18": 6050
+        },
+        "nonaz": {
+          "1": 700,
+          "2": 1400,
+          "3": 2100,
+          "4": 2800,
+          "5": 3500,
+          "6": 4200,
+          "7": 4900,
+          "8": 5600,
+          "9": 6300,
+          "10": 7000,
+          "11": 7700,
+          "12": 7700,
+          "13": 7700,
+          "14": 7700,
+          "15": 7700,
+          "16": 7700,
+          "17": 7700,
+          "18": 7700
+        }
+      },
+      "mba": {
+        "az": {
+          "1": 690,
+          "2": 1380,
+          "3": 2070,
+          "4": 2760,
+          "5": 3450,
+          "6": 4140,
+          "7": 4830,
+          "8": 5520,
+          "9": 6210,
+          "10": 6900,
+          "11": 7590,
+          "12": 7590,
+          "13": 7590,
+          "14": 7590,
+          "15": 7590,
+          "16": 7590,
+          "17": 7590,
+          "18": 7590
+        },
+        "nonaz": {
+          "1": 860,
+          "2": 1720,
+          "3": 2580,
+          "4": 3440,
+          "5": 4300,
+          "6": 5160,
+          "7": 6020,
+          "8": 6880,
+          "9": 7740,
+          "10": 8600,
+          "11": 9460,
+          "12": 9460,
+          "13": 9460,
+          "14": 9460,
+          "15": 9460,
+          "16": 9460,
+          "17": 9460,
+          "18": 9460
+        }
+      },
+      "sw_msw": {
+        "az": {
+          "1": 480,
+          "2": 960,
+          "3": 1440,
+          "4": 1920,
+          "5": 2400,
+          "6": 2880,
+          "7": 3360,
+          "8": 3840,
+          "9": 4320,
+          "10": 4800,
+          "11": 5280,
+          "12": 5280,
+          "13": 5280,
+          "14": 5280,
+          "15": 5280,
+          "16": 5280,
+          "17": 5280,
+          "18": 5280
+        },
+        "nonaz": {
+          "1": 640,
+          "2": 1280,
+          "3": 1920,
+          "4": 2560,
+          "5": 3200,
+          "6": 3840,
+          "7": 4480,
+          "8": 5120,
+          "9": 5760,
+          "10": 6400,
+          "11": 7040,
+          "12": 7040,
+          "13": 7040,
+          "14": 7040,
+          "15": 7040,
+          "16": 7040,
+          "17": 7040,
+          "18": 7040
+        }
+      },
+      "eng_ms": {
+        "az": {
+          "1": 620,
+          "2": 1240,
+          "3": 1860,
+          "4": 2480,
+          "5": 3100,
+          "6": 3720,
+          "7": 4340,
+          "8": 4960,
+          "9": 5580,
+          "10": 6200,
+          "11": 6820,
+          "12": 6820,
+          "13": 6820,
+          "14": 6820,
+          "15": 6820,
+          "16": 6820,
+          "17": 6820,
+          "18": 6820
+        },
+        "nonaz": {
+          "1": 420,
+          "2": 840,
+          "3": 1260,
+          "4": 1680,
+          "5": 2100,
+          "6": 2520,
+          "7": 2940,
+          "8": 3360,
+          "9": 3780,
+          "10": 4200,
+          "11": 4620,
+          "12": 4620,
+          "13": 4620,
+          "14": 4620,
+          "15": 4620,
+          "16": 4620,
+          "17": 4620,
+          "18": 4620
+        }
+      }
+    }
+  },
+  "footer": {
+    "secondaryItems": [
+      {
+        "text": "Maps and Locations",
+        "uri": "https://www.asu.edu/about/locations-maps",
+        "target": "BLNK"
+      },
+      {
+        "text": "Jobs",
+        "uri": "https://www.asu.edu/asujobs",
+        "target": "BLNK"
+      },
+      {
+        "text": "Directory",
+        "uri": "https://isearch.asu.edu/asu-people/",
+        "target": "BLNK"
+      },
+      {
+        "text": "Contact ASU",
+        "uri": "https://www.asu.edu/about/contact",
+        "target": "BLNK"
+      },
+      {
+        "text": "My ASU",
+        "uri": "https://my.asu.edu/",
+        "target": "BLNK"
+      }
+    ]
+  }
+}
